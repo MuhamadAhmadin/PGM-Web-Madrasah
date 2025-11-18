@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madrasah - Guru</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">
+                <h1>🏫 Madrasah</h1>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="profil.html">Profil</a></li>
+                <li><a href="guru.html" class="active">Guru</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Tim Pengajar</h1>
+            <p>Kenali para guru yang akan membimbing putra putri Anda</p>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="teachers-section">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="agama">Agama</button>
+                <button class="filter-btn" data-filter="umum">Umum</button>
+            </div>
+
+            <div class="teachers-grid" id="teachersGrid">
+                <div class="teacher-card" data-category="agama">
+                    <div class="teacher-image">
+                        <img src="https://placehold.co/300x300/4A90E2/ffffff?text=Ustadz+Ahmad" alt="Ustadz Ahmad" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect width=%22300%22 height=%22300%22 fill=%22%234A90E2%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2218%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3EUstadz%20Ahmad%3C/text%3E%3C/svg%3E'">
+                        <div class="teacher-overlay">
+                            <p>Spesialis: Al-Quran, Fiqih, Akidah</p>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Ustadz Ahmad Hidayat, S.Ag</h3>
+                        <p class="teacher-subject">Guru Agama Islam</p>
+                        <p class="teacher-bio">Lulusan UIN Jakarta dengan pengalaman mengajar lebih dari 15 tahun. Ahli dalam bidang tafsir dan hadits.</p>
+                        <div class="teacher-social">
+                            <span>📧 ahmad@madrasah.ac.id</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-category="umum">
+                    <div class="teacher-image">
+                        <img src="https://placehold.co/300x300/50C878/ffffff?text=Ibu+Siti" alt="Ibu Siti" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect width=%22300%22 height=%22300%22 fill=%22%2350C878%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2218%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3EIbu%20Siti%3C/text%3E%3C/svg%3E'">
+                        <div class="teacher-overlay">
+                            <p>Spesialis: Matematika, Fisika</p>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Ibu Siti Nurhaliza, S.Pd</h3>
+                        <p class="teacher-subject">Guru Matematika</p>
+                        <p class="teacher-bio">Lulusan Universitas Indonesia dengan gelar S.Pd. Berpengalaman mengajar matematika tingkat SMP dan SMA selama 12 tahun.</p>
+                        <div class="teacher-social">
+                            <span>📧 siti@madrasah.ac.id</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-category="agama">
+                    <div class="teacher-image">
+                        <img src="https://placehold.co/300x300/E74C3C/ffffff?text=Ustadzah+Fatimah" alt="Ustadzah Fatimah" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect width=%22300%22 height=%22300%22 fill=%22%23E74C3C%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2216%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3EUstadzah%20Fatimah%3C/text%3E%3C/svg%3E'">
+                        <div class="teacher-overlay">
+                            <p>Spesialis: Bahasa Arab, Tajwid</p>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Ustadzah Fatimah Zahra, S.Ag</h3>
+                        <p class="teacher-subject">Guru Bahasa Arab</p>
+                        <p class="teacher-bio">Lulusan Al-Azhar University dengan spesialisasi bahasa Arab dan ilmu tajwid. Mengajar selama 10 tahun.</p>
+                        <div class="teacher-social">
+                            <span>📧 fatimah@madrasah.ac.id</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-category="umum">
+                    <div class="teacher-image">
+                        <img src="https://placehold.co/300x300/FF6B6B/ffffff?text=Bapak+Budi" alt="Bapak Budi" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect width=%22300%22 height=%22300%22 fill=%22%23FF6B6B%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2218%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3EBapak%20Budi%3C/text%3E%3C/svg%3E'">
+                        <div class="teacher-overlay">
+                            <p>Spesialis: Bahasa Indonesia, Sastra</p>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Bapak Budi Santoso, S.Pd</h3>
+                        <p class="teacher-subject">Guru Bahasa Indonesia</p>
+                        <p class="teacher-bio">Lulusan Universitas Negeri Jakarta dengan pengalaman mengajar bahasa Indonesia dan sastra selama 14 tahun.</p>
+                        <div class="teacher-social">
+                            <span>📧 budi@madrasah.ac.id</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-category="umum">
+                    <div class="teacher-image">
+                        <img src="https://placehold.co/300x300/9B59B6/ffffff?text=Ibu+Desi" alt="Ibu Desi" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect width=%22300%22 height=%22300%22 fill=%22%239B59B6%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2218%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3EIbu%20Desi%3C/text%3E%3C/svg%3E'">
+                        <div class="teacher-overlay">
+                            <p>Spesialis: Bahasa Inggris, TOEFL</p>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Ibu Desi Ratnasari, S.Pd</h3>
+                        <p class="teacher-subject">Guru Bahasa Inggris</p>
+                        <p class="teacher-bio">Lulusan Universitas Pendidikan Indonesia dengan sertifikat TOEFL. Berpengalaman mengajar bahasa Inggris selama 11 tahun.</p>
+                        <div class="teacher-social">
+                            <span>📧 desi@madrasah.ac.id</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="teacher-card" data-category="agama">
+                    <div class="teacher-image">
+                        <img src="https://placehold.co/300x300/3498DB/ffffff?text=Ustadz+Rizki" alt="Ustadz Rizki" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22300%22%3E%3Crect width=%22300%22 height=%22300%22 fill=%22%233498DB%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-family=%22Arial%22 font-size=%2218%22 fill=%22white%22 text-anchor=%22middle%22 dy=%22.3em%22%3EUstadz%20Rizki%3C/text%3E%3C/svg%3E'">
+                        <div class="teacher-overlay">
+                            <p>Spesialis: Sejarah Islam, Sirah</p>
+                        </div>
+                    </div>
+                    <div class="teacher-info">
+                        <h3>Ustadz Rizki Maulana, S.Ag</h3>
+                        <p class="teacher-subject">Guru Sejarah Islam</p>
+                        <p class="teacher-bio">Lulusan UIN Yogyakarta dengan spesialisasi sejarah Islam dan sirah nabawiyah. Mengajar selama 9 tahun.</p>
+                        <div class="teacher-social">
+                            <span>📧 rizki@madrasah.ac.id</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Madrasah</h3>
+                    <p>Mendidik generasi berakhlak mulia dan berilmu untuk masa depan yang lebih baik.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Link Cepat</h3>
+                    <ul>
+                        <li><a href="index.html">Beranda</a></li>
+                        <li><a href="profil.html">Profil</a></li>
+                        <li><a href="guru.html">Guru</a></li>
+                        <li><a href="kontak.html">Kontak</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Kontak</h3>
+                    <p>📧 info@madrasah.ac.id</p>
+                    <p>📞 (021) 1234-5678</p>
+                    <p>📍 Jl. Pendidikan No. 123, Jakarta</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Madrasah. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
